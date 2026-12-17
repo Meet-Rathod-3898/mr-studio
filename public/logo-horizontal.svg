@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" fill="none">
+  <rect x="4" y="8" width="64" height="64" rx="14" fill="#123C35" />
+  <rect x="6.5" y="10.5" width="59" height="59" rx="11.5" stroke="#C59B63" stroke-opacity="0.34" stroke-width="1.2" />
+  <path
+    d="M14.5 54V26H20.2L27.8 39.2L35.4 26H41.1V54H35.6V35.6L29.3 46.2H26.3L20 35.6V54H14.5Z"
+    fill="#FFFFFF"
+  />
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M41.1 26H49.6C54.4 26 57.2 28.7 57.2 33.3C57.2 37 55 39.6 51.3 40.4L57.5 54H51.4L45.7 40.9H41.1V26ZM41.1 30.6V36H49C50.9 36 52 35 52 33.3C52 31.6 50.9 30.6 49 30.6H41.1Z"
+    fill="#C59B63"
+  />
+  <text x="86" y="41" fill="#123C35" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="27" font-weight="800" letter-spacing="1.5">
+    MR STUDIO
+  </text>
+  <rect x="86" y="50" width="22" height="2.5" rx="1.25" fill="#C59B63" />
+  <text x="116" y="55" fill="#4A5751" font-family="DM Sans, system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.2">
+    ONE-PAGE WEB STUDIO
+  </text>
+</svg>

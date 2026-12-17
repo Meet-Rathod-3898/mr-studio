@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#123C35" />
+  <rect x="40" y="40" width="1120" height="550" rx="28" stroke="#C59B63" stroke-opacity="0.28" stroke-width="2" />
+  <circle cx="1060" cy="140" r="180" fill="#C59B63" fill-opacity="0.06" />
+  <!-- Monogram -->
+  <rect x="96" y="116" width="96" height="96" rx="20" fill="#0F332D" stroke="#C59B63" stroke-opacity="0.45" stroke-width="2" />
+  <path
+    d="M111 188V140H120L132 161L144 140H153V188H144.2V156.5L134.5 173H129.5L119.8 156.5V188H111Z"
+    fill="#FFFFFF"
+  />
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M153 140H167.5C175.6 140 180.5 144.6 180.5 152.5C180.5 158.8 176.8 163.3 170.5 164.7L181.2 188H170.8L161 165.5H153V140ZM153 147.8V157.1H166.5C169.8 157.1 171.8 155.3 171.8 152.5C171.8 149.7 169.8 147.8 166.5 147.8H153Z"
+    fill="#C59B63"
+  />
+  <text x="96" y="294" fill="#FFFFFF" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="68" font-weight="800" letter-spacing="1">
+    MR STUDIO
+  </text>
+  <text x="96" y="362" fill="#C59B63" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="36" font-weight="700">
+    Digital Experiences. Real Business Growth.
+  </text>
+  <text x="96" y="434" fill="#D4E6E2" font-family="DM Sans, system-ui, sans-serif" font-size="24" font-weight="400">
+    Professional One-Page Website Design &amp; Development • ₹5,999 • 7-Day Delivery
+  </text>
+  <rect x="96" y="488" width="140" height="4" rx="2" fill="#C59B63" />
+  <text x="96" y="534" fill="#D4E6E2" font-family="DM Sans, system-ui, sans-serif" font-size="21" font-weight="500">
+    Meet Rathod  •  Bhavnagar, Gujarat, India  •  mrstudio.officialcontact@gmail.com
+  </text>
+</svg>

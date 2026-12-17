@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#123C35" />
+  <rect x="5" y="5" width="118" height="118" rx="23" stroke="#C59B63" stroke-opacity="0.34" stroke-width="2" />
+  <path
+    d="M21 92V36H32.4L47.6 62.4L62.8 36H74.2V92H63.2V55.2L50.6 76.4H44.6L32 55.2V92H21Z"
+    fill="#FFFFFF"
+  />
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M74.2 36H91.2C100.8 36 106.4 41.4 106.4 50.6C106.4 58 102 63.2 94.6 64.8L107 92H94.8L83.4 65.8H74.2V36ZM74.2 45.2V56H90C93.8 56 96 54 96 50.6C96 47.2 93.8 45.2 90 45.2H74.2Z"
+    fill="#C59B63"
+  />
+</svg>

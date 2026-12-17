@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#123C35" />
+  <rect x="2.5" y="2.5" width="59" height="59" rx="11.5" stroke="#C59B63" stroke-opacity="0.34" stroke-width="1.2" />
+  <!-- Unified M + Shared Pillar -->
+  <path
+    d="M10.5 46V18H16.2L23.8 31.2L31.4 18H37.1V46H31.6V27.6L25.3 38.2H22.3L16 27.6V46H10.5Z"
+    fill="#FFFFFF"
+  />
+  <!-- Integrated R Loop & Leg -->
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M37.1 18H45.6C50.4 18 53.2 20.7 53.2 25.3C53.2 29 51 31.6 47.3 32.4L53.5 46H47.4L41.7 32.9H37.1V18ZM37.1 22.6V28H45C46.9 28 48 27 48 25.3C48 23.6 46.9 22.6 45 22.6H37.1Z"
+    fill="#C59B63"
+  />
+</svg>
